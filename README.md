@@ -1,10 +1,9 @@
 # Anil H — Full-Stack Software Engineer Portfolio
 
-🌐 **Live Website:** [https://portfolio-self-three-38.vercel.app](https://portfolio-self-three-38.vercel.app/)
+🌐 **Live Website:** (https://portfolio-self-three-38.vercel.app/)
 
 A modern, high-performance portfolio website for **Anil H**, Full-Stack Software Engineer specializing in **Java, Spring Boot, React.js, MySQL, and Applied AI / LLM applications**.
 
-![Portfolio Preview](https://i.ibb.co/Pz1ZcYsg/photo-2026-01-30-12-40-26.jpg)
 
 ## ✨ Core Features & Highlights
 
