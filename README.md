@@ -4,7 +4,7 @@
 
 A modern, high-performance portfolio website for **Anil H**, Full-Stack Software Engineer specializing in **Java, Spring Boot, React.js, MySQL, and Applied AI / LLM applications**.
 
-![Portfolio Preview](assets/avatar.jpg)
+![Portfolio Preview](https://i.ibb.co/Pz1ZcYsg/photo-2026-01-30-12-40-26.jpg)
 
 ## ✨ Core Features & Highlights
 
