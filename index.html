@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anil H | Full-Stack Software Engineer Portfolio</title>
+
+  <!-- SEO & Meta Info -->
+  <meta name="description"
+    content="Portfolio of Anil H — Full-Stack Software Engineer specializing in Java, Spring Boot, React.js, MySQL, and AI / Computer Vision integrations.">
+  <meta name="keywords"
+    content="Anil H, Software Engineer, Full Stack Developer, Java, Spring Boot, React.js, MySQL, AI, Computer Vision, Bengaluru">
+  <meta name="author" content="Anil H">
+
+  <!-- Open Graph / Social Media Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anil H | Full-Stack Software Engineer Portfolio">
+  <meta property="og:description"
+    content="Explore projects, skills, and background of Anil H — Java, Spring Boot, React, and AI/CV Engineer.">
+  <meta property="og:image" content="assets/avatar.jpg">
+
+  <!-- Google Fonts: JetBrains Mono & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Favicon / Icon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Ambient Dynamic Canvas & Grids -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="ambient-grid"></div>
+  <div class="ambient-glow-1"></div>
+  <div class="ambient-glow-2"></div>
+
+  <!-- Main Navigation Bar -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-brand" id="nav-brand-logo">
+        <span class="pulse-dot"></span>
+        ANIL H &bull; DEV
+      </a>
+
+      <ul class="nav-center">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="terminal-trigger-btn open-terminal-btn" title="Open Interactive CLI Terminal (Ctrl+K)">
+          <span>&gt;_ CLI</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <button class="nav-toggle-btn" id="nav-toggle-btn" aria-label="Toggle navigation menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <nav class="mobile-nav-drawer" id="mobile-drawer">
+    <ul class="mobile-nav-links">
+      <li><a href="#about">About <span>→</span></a></li>
+      <li><a href="#skills">Skills &amp; Tech <span>→</span></a></li>
+      <li><a href="#projects">Projects <span>→</span></a></li>
+      <li><a href="#education">Education <span>→</span></a></li>
+      <li><a href="#certifications">Certifications <span>→</span></a></li>
+      <li><a href="#contact">Contact Me <span>→</span></a></li>
+    </ul>
+    <div style="display: flex; gap: 10px; margin-top: 10px;">
+      <button class="btn btn-primary btn-sm open-terminal-btn" style="flex:1;">Open CLI Terminal</button>
+      <button class="btn btn-outline btn-sm open-resume-btn" style="flex:1;">View Resume</button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="dot"></span>
+          AVAILABLE FOR HIRE / OPEN TO WORK
+        </div>
+
+        <h1>Hi, I'm <span class="hero-name-accent">Anil H</span></h1>
+
+        <div class="hero-role-wrapper">
+          <span class="hero-role-prefix">&gt;&nbsp;</span>
+          <span id="typewriter-text"></span>
+          <span class="cursor"></span>
+        </div>
+
+        <p class="hero-desc">
+          Computer Science Engineer specializing in <strong>full-stack architecture</strong>, high-performance backend
+          with <strong>Java &amp; Spring Boot</strong>, modern <strong>React.js</strong> interfaces, and
+          intelligent <strong>AI / Computer Vision</strong> integrations.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">Explore Projects ↓</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          <button class="btn btn-outline open-resume-btn">📄 View Resume</button>
+          <button class="btn btn-secondary open-terminal-btn" title="Launch Interactive Terminal">⚡ CLI
+            Terminal</button>
+        </div>
+
+        <div class="hero-meta-stats" style="grid-template-columns: repeat(2, 1fr); max-width: 380px;">
+          <div class="stat-box">
+            <div class="stat-val">8.34<span class="stat-hl">/10</span></div>
+            <div class="stat-lbl">CGPA &bull; B.E. CSE</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val">5<span class="stat-hl">+</span></div>
+            <div class="stat-lbl">Shipped Projects</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <div class="photo-halo">
+          <div class="photo-frame">
+            <img src="assets/avatar.jpg" alt="Anil H - Full-Stack Engineer" loading="eager">
+          </div>
+        </div>
+        <div class="photo-floating-pill">
+          <span class="pulse-live"></span>
+          Status: Ready to Deploy
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-tag">ABOUT ME</div>
+        <h2 class="sec-title">Engineering with Precision &amp; Scalability</h2>
+        <p class="sec-desc">A snapshot of my engineering philosophy, technical focus, and background.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am a graduated <strong>Computer Science &amp; Engineering</strong> professional from Yenepoya Institute of
+            Technology with a passion for architecting resilient software systems. My core expertise centers on building
+            scalable enterprise applications using <strong>Java, Spring Boot, REST APIs, and React.js</strong>, backed
+            by relational data models in <strong>MySQL</strong>.
+          </p>
+          <p>
+            Beyond traditional full-stack web applications, I actively conduct research and development in
+            <strong>Applied Artificial Intelligence and Computer Vision</strong> — including multimodal emotion
+            recognition models using CNNs, OpenCV, and EEG physiological sensor streams.
+          </p>
+          <div class="highlight-box">
+            ⚡ <strong>Core Principle:</strong> Clean architecture, deterministic state management, end-to-end security
+            (JWT &amp; HMAC validation), and responsive interfaces designed for real user impact.
+          </div>
+        </div>
+
+        <div class="spec-card">
+          <div class="spec-card-head">
+            <span>Details</span>
+            <span style="color:var(--cyan)"></span>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">FULL NAME</span>
+            <span class="spec-value">Anil H</span>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">LOCATION</span>
+            <span class="spec-value">Currently Bengaluru, Karnataka, IN</span>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">DEGREE</span>
+            <span class="spec-value">B.E. CSE (Graduated)</span>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">ACADEMIC CGPA</span>
+            <span class="spec-value" style="color:var(--amber)">8.34 / 10.0</span>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">DIRECT EMAIL</span>
+            <span class="spec-value copyable copy-trigger" data-copy-text="anilhosalli800@gmail.com"
+              title="Click to copy email">
+              anilhosalli800@gmail.com
+            </span>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">PHONE NUMBER</span>
+            <span class="spec-value copyable copy-trigger" data-copy-text="+918431811670" title="Click to copy phone">
+              +91 8431811670
+            </span>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">GITHUB REPO</span>
+            <a href="https://github.com/anilhosalli18" target="_blank" rel="noopener noreferrer" class="spec-value"
+              style="text-decoration: underline;">
+              github.com/anilhosalli18 ↗
+            </a>
+          </div>
+
+          <div class="spec-row">
+            <span class="spec-label">LINKEDIN</span>
+            <a href="https://www.linkedin.com/in/anilhosalli18/" target="_blank" rel="noopener noreferrer"
+              class="spec-value" style="text-decoration: underline;">
+              linkedin.com/in/anilhosalli18 ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-tag">TECH STACK</div>
+        <h2 class="sec-title">Skills &amp; Technologies</h2>
+        <p class="sec-desc">Modern languages, frameworks, databases, and toolsets I utilize to build end-to-end
+          products.</p>
+      </div>
+
+      <div class="skills-filter-row">
+        <button class="skills-filter-btn active" data-skill-cat="all">All Stack</button>
+        <button class="skills-filter-btn" data-skill-cat="languages">Languages</button>
+        <button class="skills-filter-btn" data-skill-cat="backend">Backend &amp; APIs</button>
+        <button class="skills-filter-btn" data-skill-cat="frontend">Frontend &amp; UI</button>
+        <button class="skills-filter-btn" data-skill-cat="database">Databases</button>
+        <button class="skills-filter-btn" data-skill-cat="ai">AI &amp; LLM</button>
+        <button class="skills-filter-btn" data-skill-cat="tools">Tools &amp; Platforms</button>
+      </div>
+
+      <div class="skills-grid-new">
+        <!-- Languages -->
+        <div class="skill-category-card" data-cat="languages">
+          <div class="skill-cat-head">
+            <span class="skill-cat-title">Programming Languages</span>
+            <span class="skill-cat-icon"></span>
+          </div>
+          <div class="chips-container">
+            <span class="tech-chip">Java</span>
+            <span class="tech-chip">Python 3</span>
+            <span class="tech-chip">C</span>
+          </div>
+        </div>
+
+        <!-- Backend & Frameworks -->
+        <div class="skill-category-card" data-cat="backend">
+          <div class="skill-cat-head">
+            <span class="skill-cat-title">Backend Frameworks &amp; Security</span>
+            <span class="skill-cat-icon"></span>
+          </div>
+          <div class="chips-container">
+            <span class="tech-chip">Spring Boot</span>
+            <span class="tech-chip">Spring Security</span>
+            <span class="tech-chip">RESTful APIs</span>
+            <span class="tech-chip">JWT Authentication</span>
+            <span class="tech-chip">JSON</span>
+            <span class="tech-chip">Flask (Python)</span>
+          </div>
+        </div>
+
+        <!-- Frontend -->
+        <div class="skill-category-card" data-cat="frontend">
+          <div class="skill-cat-head">
+            <span class="skill-cat-title">Frontend &amp; UI Engineering</span>
+            <span class="skill-cat-icon"></span>
+          </div>
+          <div class="chips-container">
+            <span class="tech-chip">React.js 18</span>
+            <span class="tech-chip">React Router</span>
+            <span class="tech-chip">HTML5</span>
+            <span class="tech-chip">CSS3</span>
+          </div>
+        </div>
+
+        <!-- Databases -->
+        <div class="skill-category-card" data-cat="database">
+          <div class="skill-cat-head">
+            <span class="skill-cat-title">Database Systems</span>
+            <span class="skill-cat-icon"></span>
+          </div>
+          <div class="chips-container">
+            <span class="tech-chip">MySQL</span>
+            <span class="tech-chip">MongoDB</span>
+            <span class="tech-chip">SQLite</span>
+          </div>
+        </div>
+
+        <!-- AI & CV -->
+        <div class="skill-category-card" data-cat="ai">
+          <div class="skill-cat-head">
+            <span class="skill-cat-title">AI, LLM &amp; Data Science</span>
+            <span class="skill-cat-icon"></span>
+          </div>
+          <div class="chips-container">
+            <span class="tech-chip">OpenCV</span>
+            <span class="tech-chip">TensorFlow / Keras</span>
+            <span class="tech-chip">Pandas &amp; NumPy</span>
+            <span class="tech-chip">LLM &amp; Chatbot</span>
+            <span class="tech-chip">RAG Architecture</span>
+          </div>
+        </div>
+
+        <!-- Tools & Platforms -->
+        <div class="skill-category-card" data-cat="tools">
+          <div class="skill-cat-head">
+            <span class="skill-cat-title">Tools &amp; Platforms</span>
+            <span class="skill-cat-icon"></span>
+          </div>
+          <div class="chips-container">
+            <span class="tech-chip">Git</span>
+            <span class="tech-chip">GitHub</span>
+            <span class="tech-chip">Postman API Testing</span>
+            <span class="tech-chip">VS Code</span>
+            <span class="tech-chip">IntelliJ IDEA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-tag">PORTFOLIO WORK</div>
+        <h2 class="sec-title">Featured Engineering Projects</h2>
+        <p class="sec-desc">Production-ready applications spanning full-stack architectures, payment integrations, and
+          AI models.</p>
+      </div>
+
+      <div class="project-filters">
+        <button class="project-filter-btn active" data-filter="all">All Projects (6)</button>
+        <button class="project-filter-btn" data-filter="fullstack">Full-Stack</button>
+        <button class="project-filter-btn" data-filter="ai">AI / Computer Vision</button>
+        <button class="project-filter-btn" data-filter="web">Web Apps</button>
+      </div>
+
+      <div class="projects-stack-list">
+
+        <!-- Project 1: B-MART -->
+        <div class="project-card-new bracket" data-category="fullstack web">
+          <div class="project-top">
+            <div>
+              <span class="project-num-tag">PROJECT 01 &bull; E-COMMERCE SAAS</span>
+              <h3 class="project-name" style="margin-top: 8px;">B-MART &mdash; Full-Stack E-Commerce Platform</h3>
+            </div>
+            <span class="project-badge-pill">Enterprise Full-Stack</span>
+          </div>
+
+          <div class="project-tags-row">
+            <span class="project-tag">Java</span>
+            <span class="project-tag">Spring Boot</span>
+            <span class="project-tag">React 18</span>
+            <span class="project-tag">MySQL</span>
+            <span class="project-tag">Spring Security &amp; JWT</span>
+            <span class="project-tag">Razorpay HMAC-SHA256</span>
+            <span class="project-tag">Cloudinary</span>
+          </div>
+
+          <ul class="project-highlights-list">
+            <li>Built an end-to-end digital commerce ecosystem featuring a responsive <strong>React 18</strong>
+              storefront and high-throughput <strong>Spring Boot</strong> micro-services.</li>
+            <li>Engineered complete checkout flows with real-time cart state, dynamic coupon calculations, and
+              <strong>Razorpay payment gateway integration</strong> with cryptographically verified HMAC-SHA256
+              webhooks.
+            </li>
+            <li>Implemented stateless authentication using <strong>JWT and Spring Security</strong> with role-based
+              dashboard for product catalogs, order tracking, and image storage via Cloudinary.</li>
+          </ul>
+
+          <div class="project-footer-actions">
+            <a href="https://github.com/anilhosalli18" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary btn-sm">
+              🚀 Live Demo ↗
+            </a>
+            <a href="https://github.com/anilhosalli18" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline btn-sm">
+              💻 GitHub Repo ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2: Employee Management System -->
+        <div class="project-card-new bracket" data-category="fullstack">
+          <div class="project-top">
+            <div>
+              <span class="project-num-tag">PROJECT 02 &bull; ENTERPRISE PORTAL</span>
+              <h3 class="project-name" style="margin-top: 8px;">Full-Stack Employee Management System</h3>
+            </div>
+            <span class="project-badge-pill">CRUD &amp; RBAC</span>
+          </div>
+
+          <div class="project-tags-row">
+            <span class="project-tag">Java</span>
+            <span class="project-tag">Spring Boot</span>
+            <span class="project-tag">React.js</span>
+            <span class="project-tag">MySQL</span>
+            <span class="project-tag">Spring Data JPA</span>
+            <span class="project-tag">RESTful APIs</span>
+          </div>
+
+          <ul class="project-highlights-list">
+            <li>Designed a centralized workforce operations management system with robust multi-role access controls
+              (Admin, HR, Staff).</li>
+            <li>Created comprehensive REST APIs for rapid employee onboarding, department transfers, performance
+              logging, and automated salary slip generation.</li>
+            <li>Optimized relational database queries in <strong>MySQL with JPA/Hibernate indexing</strong>, minimizing
+              latency across large employee directories.</li>
+          </ul>
+
+          <div class="project-footer-actions">
+            <a href="https://ems-frontend-gjok.onrender.com" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary btn-sm">
+              🚀 Live Demo ↗
+            </a>
+            <a href="https://github.com/anilhosalli18" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline btn-sm">
+              💻 GitHub Repo ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3: Multimodal Emotion Recognition -->
+        <div class="project-card-new bracket" data-category="ai">
+          <div class="project-top">
+            <div>
+              <span class="project-num-tag">PROJECT 03 &bull; DEEP LEARNING &amp; RESEARCH</span>
+              <h3 class="project-name" style="margin-top: 8px;">Multimodal Emotion Recognition AI Architecture</h3>
+            </div>
+            <span class="project-badge-pill"
+              style="color:var(--emerald); border-color:rgba(56,239,125,0.3); background:var(--emerald-subtle);">92.58%
+              Accuracy</span>
+          </div>
+
+          <div class="project-tags-row">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">OpenCV</span>
+            <span class="project-tag">TensorFlow / Keras</span>
+            <span class="project-tag">FER2013 Dataset</span>
+            <span class="project-tag">DREAMER Dataset</span>
+            <span class="project-tag">Flask API</span>
+          </div>
+
+          <ul class="project-highlights-list">
+            <li>Architected a dual-stream multimodal neural network combining <strong>facial expression vision
+                data</strong> with <strong>EEG physiological biosignals</strong> for robust human emotion
+              classification.</li>
+            <li>Conducted signal filtering, spatial feature extraction, and transfer learning on benchmark datasets,
+              boosting model accuracy to a peak <strong>92.58%</strong>.</li>
+            <li>Built an interactive Python Flask real-time testing harness for inference streaming from live video and
+              sensory inputs.</li>
+          </ul>
+
+          <div class="project-footer-actions">
+            <a href="https://multimodal-emotion-recognition-fer2013.onrender.com" target="_blank"
+              rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              🚀 Live Demo ↗
+            </a>
+            <a href="https://github.com/anilhosalli18" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline btn-sm">
+              💻 GitHub Repo ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 4: Smart Face Attendance -->
+        <div class="project-card-new bracket" data-category="ai fullstack">
+          <div class="project-top">
+            <div>
+              <span class="project-num-tag">PROJECT 04 &bull; COMPUTER VISION</span>
+              <h3 class="project-name" style="margin-top: 8px;">Real-Time Face Recognition &amp; Automated Attendance
+              </h3>
+            </div>
+            <span class="project-badge-pill">Live CV Stream</span>
+          </div>
+
+          <div class="project-tags-row">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">OpenCV</span>
+            <span class="project-tag">dlib</span>
+            <span class="project-tag">MongoDB</span>
+            <span class="project-tag">Streamlit</span>
+          </div>
+
+          <ul class="project-highlights-list">
+            <li>Engineered an automated attendance capture system that scans live classroom video feeds, extracts 128-d
+              facial embeddings, and matches against student profiles in sub-second time.</li>
+            <li>Integrated with <strong>MongoDB</strong> for instant timestamp logging, preventing duplicate entries and
+              exporting daily attendance metrics into CSV/PDF reports.</li>
+            <li>Implemented anti-spoofing heuristics to prevent photo-based bypasses and handle variable ambient
+              lighting conditions.</li>
+          </ul>
+
+          <div class="project-footer-actions">
+            <a href="https://ai-face-attendance-1k4q.onrender.com" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary btn-sm">
+              🚀 Live Demo ↗
+            </a>
+            <a href="https://github.com/anilhosalli18" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline btn-sm">
+              💻 GitHub Repo ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 5: PDF RAG Chatbot -->
+        <div class="project-card-new bracket" data-category="ai fullstack web">
+          <div class="project-top">
+            <div>
+              <span class="project-num-tag">PROJECT 05 &bull; GENERATIVE AI &amp; RAG</span>
+              <h3 class="project-name" style="margin-top: 8px;">PDF RAG Chatbot &amp; Knowledge Search Engine</h3>
+            </div>
+            <span class="project-badge-pill"
+              style="color:var(--cyan); border-color:var(--panel-border); background:var(--cyan-subtle);">Vector Search
+              Engine</span>
+          </div>
+
+          <div class="project-tags-row">
+            <span class="project-tag">Python</span>
+            <span class="project-tag">LangChain</span>
+            <span class="project-tag">RAG Architecture</span>
+            <span class="project-tag">FAISS Vector DB</span>
+            <span class="project-tag">Streamlit</span>
+            <span class="project-tag">OpenAI LLM</span>
+            <span class="project-tag">PyPDF</span>
+          </div>
+
+          <ul class="project-highlights-list">
+            <li>Architected an intelligent Retrieval-Augmented Generation (RAG) system enabling interactive
+              conversational Q&amp;A over multi-page PDF documents.</li>
+            <li>Engineered vector embeddings pipeline using <strong>FAISS vector search indexing</strong> and chunking
+              for sub-second semantic retrieval.</li>
+            <li>Built an interactive Streamlit UI with live chat history, source document citation tracking, and
+              response streaming.</li>
+          </ul>
+
+          <div class="project-footer-actions">
+            <a href="https://pdf-rag-chatbot-g53vwekltbrys3cknewxth.streamlit.app/" target="_blank"
+              rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              🚀 Streamlit App ↗
+            </a>
+            <a href="https://pdf-rag-chatbot-795d.onrender.com" target="_blank" rel="noopener noreferrer"
+              class="btn btn-secondary btn-sm">
+              🌐 Render Service ↗
+            </a>
+            <a href="https://github.com/anilhosalli18" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline btn-sm">
+              💻 GitHub Repo ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 6: In-Browser Code IDE -->
+        <div class="project-card-new bracket" data-category="web fullstack">
+          <div class="project-top">
+            <div>
+              <span class="project-num-tag">PROJECT 06 &bull; DEVELOPER TOOLING</span>
+              <h3 class="project-name" style="margin-top: 8px;">In-Browser Multi-Language Code Execution IDE</h3>
+            </div>
+            <span class="project-badge-pill">Dev Tools &amp; Web</span>
+          </div>
+
+          <div class="project-tags-row">
+            <span class="project-tag">React.js</span>
+            <span class="project-tag">Node.js</span>
+            <span class="project-tag">Express</span>
+            <span class="project-tag">Piston Compiler Engine</span>
+            <span class="project-tag">WebSocket</span>
+          </div>
+
+          <ul class="project-highlights-list">
+            <li>Created a fast, web-based code playground supporting syntax highlighting, line indexing, and remote
+              execution for Java, Python, C++, and JavaScript.</li>
+            <li>Implemented custom standard input (stdin) test case feeds and instant stdout/stderr parsing with
+              execution timeout guarantees.</li>
+            <li>Packaged an elegant VS Code-inspired dark UI with custom themes, font size scaling, and one-click
+              snippet sharing.</li>
+          </ul>
+
+          <div class="project-footer-actions">
+            <a href="https://github.com/anilhosalli18" target="_blank" rel="noopener noreferrer"
+              class="btn btn-primary btn-sm">
+              🚀 Live Demo ↗
+            </a>
+            <a href="https://github.com/anilhosalli18" target="_blank" rel="noopener noreferrer"
+              class="btn btn-outline btn-sm">
+              💻 GitHub Repo ↗
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION SECTION -->
+  <section id="education" class="education">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-tag">ACADEMIC JOURNEY</div>
+        <h2 class="sec-title">Education &amp; Background</h2>
+        <p class="sec-desc">Formal academic training in computer science, software engineering principles, and
+          mathematics.</p>
+      </div>
+
+      <div class="timeline-track">
+        <!-- Node 1: College -->
+        <div class="timeline-node">
+          <div class="timeline-node-marker"></div>
+          <div class="timeline-card">
+            <h4>Bachelor of Engineering (B.E.) in Computer Science &amp; Engineering</h4>
+            <div class="timeline-meta">
+              <span>🏛️ Yenepoya Institute of Technology, Moodbidri, Mangaluru</span>
+              <span>📅 Graduated</span>
+              <span class="score-badge">CGPA: 8.34 / 10.0</span>
+            </div>
+            <p style="color:var(--text-dim); font-size:14.5px;">
+              Focused on Java, Python, Html, Css, Databases, Data Structures, Networking, and Artificial Intelligence.
+            </p>
+          </div>
+        </div>
+
+        <!-- Node 2: Pre-University -->
+        <div class="timeline-node">
+          <div class="timeline-node-marker"></div>
+          <div class="timeline-card">
+            <h4>Pre-University Course (PUC &bull; PCMB Science)</h4>
+            <div class="timeline-meta">
+              <span>🏛️ SES Vidyamandir PU College, Sandur, Ballari</span>
+
+              <span class="score-badge">Science Stream</span>
+            </div>
+            <p style="color:var(--text-dim); font-size:14.5px;">
+              Core coursework in Physics, Chemistry, Mathematics, and Biology with an emphasis on analytical reasoning,
+              problem solving, and discrete mathematics.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS SECTION -->
+  <section id="certifications" class="certifications">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-tag">CREDENTIALS</div>
+        <h2 class="sec-title">Certifications &amp; Credentials</h2>
+        <p class="sec-desc">Verified technical certifications across web development, databases, and full-stack
+          frameworks.</p>
+      </div>
+
+      <div class="certs-grid">
+        <a href="https://www.udemy.com/certificate/UC-8b6cf0aa-6df7-4480-9e09-d9cef7977eab/" target="_blank"
+          rel="noopener noreferrer" class="cert-card-new">
+          <span class="cert-name">Python &amp; Django Framework For Beginners</span>
+          <span class="cert-issuer">Udemy ↗</span>
+        </a>
+
+        <a href="https://www.udemy.com/certificate/UC-40beedbb-f817-4942-9d63-f2bda009b854/" target="_blank"
+          rel="noopener noreferrer" class="cert-card-new">
+          <span class="cert-name">CSS &amp; JavaScript Complete Course For Beginners</span>
+          <span class="cert-issuer">Udemy ↗</span>
+        </a>
+
+        <a href="https://www.udemy.com/certificate/UC-302111b0-1870-4beb-b877-7306cfb70881/" target="_blank"
+          rel="noopener noreferrer" class="cert-card-new">
+          <span class="cert-name">Foundations of Web Development: CSS, Bootstrap, JS, React</span>
+          <span class="cert-issuer">Udemy ↗</span>
+        </a>
+
+        <a href="https://courses.cognitiveclass.ai/certificates/e4b49612edb041bab3cc0c01c2ec1d81" target="_blank"
+          rel="noopener noreferrer" class="cert-card-new">
+          <span class="cert-name">SQL and Relational Databases</span>
+          <span class="cert-issuer">IBM Cognitive ↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="contact-box bracket">
+        <div class="sec-tag" style="justify-content:center;">GET IN TOUCH</div>
+        <h2 class="sec-title">Let's Build Something Great</h2>
+        <p>
+          I am actively seeking <strong>Full-Time Software Engineer / Full-Stack Developer</strong> opportunities and
+          high-growth engineering roles. Whether you have a project in mind, a hiring opportunity, or just want to
+          connect &mdash; drop a message!
+        </p>
+
+        <div class="contact-quick-links">
+          <a href="mailto:anilhosalli800@gmail.com" class="btn btn-outline">
+            ✉️ Email Me Directly
+          </a>
+          <a href="tel:+918431811670" class="btn btn-outline">
+            📞 Call +91 8431811670
+          </a>
+          <a href="https://www.linkedin.com/in/anilhosalli18/" target="_blank" rel="noopener noreferrer"
+            class="btn btn-outline">
+            LinkedIn Profile ↗
+          </a>
+          <a href="https://github.com/anilhosalli18" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            GitHub Profile ↗
+          </a>
+        </div>
+
+        <!-- Interactive Contact Form -->
+        <form id="contact-form" style="max-width: 540px; margin: 0 auto; text-align: left;">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 14px;">
+            <div>
+              <label for="c-name"
+                style="font-family: var(--font-mono); font-size: 11px; color: var(--amber); display: block; margin-bottom: 6px; text-transform: uppercase;">Your
+                Name</label>
+              <input type="text" id="c-name" required placeholder="Your Name"
+                style="width: 100%; padding: 11px 14px; background: rgba(7, 25, 47, 0.8); border: 1px solid var(--panel-border); color: var(--white); border-radius: var(--radius-sm); font-family: var(--font-sans); font-size: 14px;">
+            </div>
+            <div>
+              <label for="c-email"
+                style="font-family: var(--font-mono); font-size: 11px; color: var(--amber); display: block; margin-bottom: 6px; text-transform: uppercase;">Your
+                Email</label>
+              <input type="email" id="c-email" required placeholder="Your Email Address"
+                style="width: 100%; padding: 11px 14px; background: rgba(7, 25, 47, 0.8); border: 1px solid var(--panel-border); color: var(--white); border-radius: var(--radius-sm); font-family: var(--font-sans); font-size: 14px;">
+            </div>
+          </div>
+          <div style="margin-bottom: 18px;">
+            <label for="c-message"
+              style="font-family: var(--font-mono); font-size: 11px; color: var(--amber); display: block; margin-bottom: 6px; text-transform: uppercase;">Message
+              / Opportunity Details</label>
+            <textarea id="c-message" required rows="4"
+              placeholder="Hello Anil, "
+              style="width: 100%; padding: 11px 14px; background: rgba(7, 25, 47, 0.8); border: 1px solid var(--panel-border); color: var(--white); border-radius: var(--radius-sm); font-family: var(--font-sans); font-size: 14px; resize: vertical;"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            Send Message &rarr;
+          </button>
+        </form>
+
+        <div class="contact-direct-card">
+          <div class="direct-link-item copy-trigger" data-copy-text="anilhosalli800@gmail.com"
+            title="Click to copy email">
+            <span class="dl-label">Email Address (Click to copy)</span>
+            <span class="dl-val">anilhosalli800@gmail.com</span>
+          </div>
+
+          <div class="direct-link-item copy-trigger" data-copy-text="+918431811670" title="Click to copy phone">
+            <span class="dl-label">Phone / WhatsApp (Click to copy)</span>
+            <span class="dl-val">+91 8431811670</span>
+          </div>
+
+          <div class="direct-link-item">
+            <span class="dl-label">Current Location</span>
+            <span class="dl-val">Bengaluru, Karnataka, IN</span>
+          </div>
+
+          <div class="direct-link-item">
+            <span class="dl-label">Availability</span>
+            <span class="dl-val" style="color:var(--emerald)">Immediate / Open for Fullstack Developer Roles</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <span class="footer-mark">ANIL H</span> &bull; Full-Stack Software Engineer
+      </div>
+      <div class="footer-copy">
+      </div>
+      <a href="#hero" class="footer-back-top">&uarr; Back to top</a>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE CLI / TERMINAL MODAL (Ctrl + K) -->
+  <div class="terminal-modal-backdrop" id="terminal-modal" role="dialog" aria-modal="true"
+    aria-label="Interactive CLI Terminal">
+    <div class="terminal-window">
+      <div class="terminal-header">
+        <div class="terminal-dots">
+          <span class="terminal-dot dot-red"></span>
+          <span class="terminal-dot dot-yellow"></span>
+          <span class="terminal-dot dot-green"></span>
+        </div>
+        <div class="terminal-title">terminal &mdash; anil@portfolio: ~ (zsh)</div>
+        <button class="terminal-close-btn" id="terminal-close-btn" aria-label="Close Terminal">✕</button>
+      </div>
+
+      <div class="terminal-body">
+        <div class="terminal-output" id="terminal-output">
+          <div class="terminal-welcome">
+            ⚡ Welcome to Anil H's interactive terminal! [Version 2.4.0]<br>
+            Type <strong style="color:var(--cyan)">help</strong> to list available commands or click the shortcut
+            buttons below.
+          </div>
+        </div>
+
+        <div class="terminal-input-row">
+          <span class="terminal-prompt">anil@portfolio:~$</span>
+          <input type="text" id="term-cmd-input" class="terminal-input"
+            placeholder="Type a command (e.g. skills, projects, about)..." autocomplete="off" spellcheck="false">
+        </div>
+      </div>
+
+      <div class="terminal-help-pills">
+        <span class="term-cmd-pill" data-cmd="help">help</span>
+        <span class="term-cmd-pill" data-cmd="about">about</span>
+        <span class="term-cmd-pill" data-cmd="skills">skills</span>
+        <span class="term-cmd-pill" data-cmd="projects">projects</span>
+        <span class="term-cmd-pill" data-cmd="education">education</span>
+        <span class="term-cmd-pill" data-cmd="contact">contact</span>
+        <span class="term-cmd-pill" data-cmd="hire">hire</span>
+        <span class="term-cmd-pill" data-cmd="resume">resume</span>
+        <span class="term-cmd-pill" data-cmd="clear">clear</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESUME QUICK-VIEW MODAL -->
+  <div class="resume-modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-label="Resume Quick View">
+    <div class="resume-card-wrap">
+      <div class="resume-modal-head">
+        <div class="resume-modal-title">📄 Anil H &mdash; Curriculum Vitae / Resume</div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="assets/resume.pdf" target="_blank" download="Anil_H_Resume.pdf" class="btn btn-primary btn-sm">
+            📥 Download PDF Resume
+          </a>
+          <button class="btn btn-secondary btn-sm" id="print-resume-btn">🖨️ Print / Save PDF</button>
+          <button class="btn btn-secondary btn-sm" id="resume-close-btn">✕ Close</button>
+        </div>
+      </div>
+
+      <div class="resume-modal-body" style="padding: 0; flex: 1; min-height: 72vh; display: flex; flex-direction: column;">
+        <iframe src="assets/resume.pdf" style="width: 100%; height: 100%; flex: 1; min-height: 72vh; border: none;" title="Anil H Resume PDF"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1-CLICK CLIPBOARD TOAST NOTIFICATION -->
+  <div class="toast-box" id="toast-box" role="alert">
+    <span>✓</span>
+    <span id="toast-msg">Copied to clipboard!</span>
+  </div>
+
+  <!-- Main Application Script -->
+  <script src="app.js"></script>
+</body>
+
+</html>
